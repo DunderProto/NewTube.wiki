@@ -1,4 +1,4 @@
-# Discord Design Documents
+# NewTube Design Documents
 <ul>
 <li><a href="https://github.com/DunderProto/NewTube/wiki/Schema">Schema</a></li>
 <li><a href="https://github.com/DunderProto/NewTube/wiki/MVP-List">MVP List</a></li>
